@@ -579,7 +579,7 @@ export function createRenderer(canvas) {
     artificialHorizon(392, FIELD.height - 62, 34, state);
     gauge(478, FIELD.height - 62, 34, 'ALT m', Math.max(0, state.alt), 0, 400, '', 0);
     gauge(562, FIELD.height - 62, 34, 'KM/H', state.speed * 3.6, 0, 350, '', 300);
-    compassTape(700, FIELD.height - 62, 150, state.heading);
+    compassTape(695, FIELD.height - 62, 180, state.heading);
     // Throttle lever.
     ctx.fillStyle = PALETTE.text;
     ctx.font = 'bold 12px ' + FONT;
